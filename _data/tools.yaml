@@ -21,3 +21,14 @@
   version_src: package-json
   web: "https://capture-tb-hiv.github.io/CASC/"
   excel: "/assets/CAPTURE_mechanistic_cost_function.xlsx"
+
+- name: TB Patient Cost Calculator (TB-PaCC)
+  docs: https://github.com/CAPTURE-TB-HIV/tb-lmic-patientcosts-review
+  gh_repo: PaCC
+  web: "https://capture-tb-hiv.github.io/PaCC"
+  version: 1.0.0--beta
+  paper: 
+  description: > 
+    TB-PaCC is a webtool for the estimation of per-episode TB household costs (previously 
+    referred to as TB patient costs). Estimates are provided for 129 low- and middle-
+    income countries between 2009-2024. Costs are stratified by category and as care cascade phase.
