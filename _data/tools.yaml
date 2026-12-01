@@ -33,14 +33,4 @@
     referred to as TB patient costs). Estimates are provided for 129 low- and middle-
     income countries between 2009-2024. Costs are stratified by category and as care cascade phase.
 
- - name: Framework for estimating the costs of community-based HIV service delivery at scale
-  docs: https://github.com/CAPTURE-TB-HIV/community-framework
-  gh_repo: community-framework
-  web: "https://capture-tb-hiv.github.io/community-framework"
-  version: 1.0.0--beta
-  paper: 
-  description: > 
-    This report focuses specifically on community-based HIV interventions, where the heterogeneity of costs
-    across settings, delivery models, and scales of operation presents challenges for cost estimation and
-    transferability. It seeks to provide the conceptual and empirical groundwork to inform the development
-    of mechanistic cost functions for community-based HIV delivery. 
+
