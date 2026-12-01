@@ -11,12 +11,12 @@ guidance:
        <a href="assets/CAPTURE_mechanistic_cost_function.xlsx">here</a>.
     file: assets/CAPTURE_cost_function_manual.pdf
 
-     - name: Framework for estimating the costs of community-based HIV service delivery at scale
-   description: > 
-    This report focuses specifically on community-based HIV interventions, where the heterogeneity of costs
-    across settings, delivery models, and scales of operation presents challenges for cost estimation and
-    transferability. It seeks to provide the conceptual and empirical groundwork to inform the development
-    of mechanistic cost functions for community-based HIV delivery. 
-    file: assets/community-framework.pdf
+  - name: Framework for estimating the costs of community-based HIV service delivery at scale
+     description: > 
+      This report focuses specifically on community-based HIV interventions, where the heterogeneity of costs
+      across settings, delivery models, and scales of operation presents challenges for cost estimation and
+      transferability. It seeks to provide the conceptual and empirical groundwork to inform the development
+      of mechanistic cost functions for community-based HIV delivery. 
+     file: assets/community-framework.pdf
 
 papers:
