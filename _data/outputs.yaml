@@ -1,6 +1,24 @@
 presentations:
-  - name: Costs at scale - a cost function for HIV & TB services to support allocative efficiency analysis.
+  - name: Modelling dynamic unit costs and capacity constraints, for cost-effectiveness analysis and budgeting
+    description: Presented in CAPTURE hosted brown bag seminar, "Modelling non-constant marginal costs and capacity constraints"
+    file: assets/brownbag_w1_2026.pdf
+  - name: Projecting the costs of community-based HIV service delivery across settings & scale - Foundations for a mechanistic framework
+    description: Presented in CAPTURE hosted brown bag seminar, "Modelling non-constant marginal costs and capacity constraints"
+    file: assets/brownbag_w2_2026.pdf
+  - name: Predicting costs incurred by TB-affected households in low- and middle-income countries
+    description: Presented in CAPTURE hosted brown bag seminar, "Extrapolating and synthesising cost evidence across settings "
+    file: assets/brownbag_w3tb_2026.pdf
+  - name: Costs faced by persons receiving HIV care in low- and middle-income countries
+    description: Presented in CAPTURE hosted brown bag seminar, "Extrapolating and synthesising cost evidence across settings "
+    file: assets/brownbag_w3hiv_2026.pdf
+  - name: Estimating provider-incurred TB costs improved data, cost functions, web tools
+    description: Presented in CAPTURE hosted brown bag seminar, "Extrapolating and synthesising cost evidence across settings"
+    file: assets/brownbag_w5_2026.pdf
+  - name: Costs borne by TB-affected households in low- and middle-income countries - A systematic review and meta-analysis.
     description: Presented at the 2026 World Conference on Lung Health
+    file: assets/Swartwood_TBPatientCosts_Union26.pdf
+  - name: Costs at scale - a cost function for HIV & TB services to support allocative efficiency analysis.
+    description: Presented at the 2025 World Conference on Lung Health
     file: assets/WCLH_CAPTURE.pdf
 
 guidance:
